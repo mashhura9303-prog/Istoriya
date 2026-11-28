@@ -1,6 +1,6 @@
 # 29-noyabr — interaktiv stikerlar (Instagram ilovasida qo'lda, 30 soniya)
 
-API stikerlarni qo'ya olmaydi. Istoriya chiqqach: Instagram → profil rasmi (istoriya) → pastdagi «...» emas, **«Изменить / Tahrirlash»** imkoni yo'q bo'lgani uchun stikerni **yangi istoriya** sifatida qo'shing yoki istoriyani o'zingiz joylashda qo'shing.
+Instagram API stikerni qo'ya olmaydi, joylangan istoriyaga esa stikerni keyin qo'shib bo'lmaydi. Shuning uchun: 9:00 dagi istoriyadan keyin Instagram'da **+ → Istoriya** → istalgan fon (yoki shu rasmning skrinshoti) → yuqoridagi **stiker** belgisi → **Опрос / Викторина** ni tanlang va quyidagi matnni yozing.
 
 **1-slayd — Опрос (So'rovnoma):**
 - UZ: «Сиз қон босимингизни мунтазам ўлчайсизми?» → «Ҳа» / «Йўқ»
