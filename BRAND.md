@@ -51,3 +51,4 @@ Reference: `brand/ref1.jpg` (gorizontal, stetoskop qo'lda), `brand/ref2.jpg` (ve
 - Tasdiqlangan AI rasmlar: `brand/ai/` (egasi tasdiqlagandan keyin). Hozircha: 1_studiya_kostyum, 4_bej_studiya — egasining tasdig'ini kutmoqda.
 - Bo'lmagan voqealar (konferensiyada nutq, mukofot va h.k.) yaratilmaydi. Neytral muhitlar: studiya, kabinet, klinika interyeri.
 - Instagram qoidasi: fotorealistik AI rasm — «AI bilan yaratilgan» deb belgilanadi (story pastida kichik «AI визуал» yozuvi).
+- Model: egasi **Nano Banana Pro** ni tanladi (28.11.2026) — yuz o'xshashligi eng yaxshi. Reference: ref1, ref2 (GitHub) + vidIQ kutubxonasidagi selfi imageId'lar: front 8db16a8d-eff2-4785-8c45-85ddbeb0427a, 45° 84a4f5db-f7be-49c5-b03d-8ab8fa3bd65f, profil c6b84846-a984-4c9a-a093-98d37a54c5b2 (selfilar ochiq repo'ga yuklanmaydi). Bir rasm ≈28 vidIQ krediti.
