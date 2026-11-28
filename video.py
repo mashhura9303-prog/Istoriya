@@ -54,11 +54,11 @@ def frame(spec,t,base):
             ft=P.F("Montserrat_800ExtraBold",92)
             y=text_block(d,im,X,TY,P.wrap(d,s["title"],ft,MW),ft,P.WHITE,a)
             prog=min(1,max(0,(t-s["t0"])/2.6)); br=t-s["t0"]>2.6
-            pts=ecg_pts(y+(90 if s.get("photo") else 220),prog,s.get("broken",True) and br)
+            pts=ecg_pts(y+(150 if s.get("photo") else 220),prog,s.get("broken",True) and br)
             if len(pts)>1: d.line(pts,fill=P.GOLD,width=6,joint="curve")
             if s.get("note") and t>=s["note_t"]:
                 fn=P.F("Inter_600SemiBold",46); b=appear(t,s["note_t"])
-                text_block(d,im,X,y+(200 if s.get("photo") else 420),P.wrap(d,s["note"],fn,MW),fn,P.GOLD_L,b,lh=62)
+                text_block(d,im,X,y+(260 if s.get("photo") else 420),P.wrap(d,s["note"],fn,MW),fn,P.GOLD_L,b,lh=62)
         elif s["type"]=="list":
             ft=P.F("Montserrat_800ExtraBold",80)
             y=text_block(d,im,X,300,P.wrap(d,s["title"],ft,MW),ft,P.WHITE,a)
@@ -79,7 +79,9 @@ def frame(spec,t,base):
             if a>0:
                 rr=int(r*pulse*(0.6+0.4*a))
                 d.ellipse((cx-rr,cy-rr,cx+rr,cy+rr),outline=P.GOLD,width=8)
-                fb=P.F("Montserrat_800ExtraBold",190)
+                fs_=190
+                while fs_>90 and d.textlength(s["big"],font=P.F("Montserrat_800ExtraBold",fs_))>2*r*0.78: fs_-=8
+                fb=P.F("Montserrat_800ExtraBold",fs_)
                 text_block(d,im,cx,cy,[s["big"]],fb,P.GOLD,a,anchor="mm")
             ft=P.F("Montserrat_800ExtraBold",72)
             lines=P.wrap(d,s["title"],ft,MW); 
