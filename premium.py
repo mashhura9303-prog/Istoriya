@@ -14,7 +14,7 @@ def bg():
     glow=glow.filter(ImageFilter.GaussianBlur(160)); im.paste((40,80,140),(0,0),glow)
     d=ImageDraw.Draw(im)
     for x in range(60,W,60):
-        for y in range(60,700,60): d.point((x,y),fill=(40,62,98))
+        for y in range(60,int(H*0.36),60): d.point((x,y),fill=(40,62,98))
     return im
 def wrap(d,text,font,maxw):
     out=[];line=""
@@ -43,6 +43,8 @@ def place_photo(im,ph):
     im.paste(Image.new("RGB",(W,PH),NAVY1),(0,0),top)
     return PH
 def render(spec,out):
+    global W,H
+    W,H=spec.get("size",[1080,1920])
     im=bg(); d=ImageDraw.Draw(im); X=80; MW=W-2*X
     # top label + slide indicator
     d.text((X,120),spec["label"],font=F("Inter_600SemiBold",30),fill=GOLD)
@@ -92,6 +94,16 @@ def render(spec,out):
             d.rectangle((X,y+20,X+18,y+24),fill=GOLD)
             for l in lines: d.text((X+50,y),l,font=fs,fill=WHITE); y+=58
             y+=24
+    if spec.get("statement"):
+        fs=F("Montserrat_700Bold",spec.get("statement_size",58))
+        for l in wrap(d,spec["statement"],fs,MW): d.text((X,y),l,font=fs,fill=GOLD_L); y+=int(fs.size*1.25)
+        y+=20
+    if spec.get("small"):
+        fs=F("Inter_400Regular",34)
+        for s_ in spec["small"]:
+            d.rectangle((X,y+16,X+10,y+26),fill=GOLD)
+            for l in wrap(d,s_,fs,MW-40): d.text((X+30,y),l,font=fs,fill=SOFT); y+=46
+            y+=18
     y+=30
     if spec.get("conclusion"):
         fc=F("Inter_600SemiBold",40); lines=wrap(d,spec["conclusion"],fc,MW-50)

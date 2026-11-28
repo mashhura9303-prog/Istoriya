@@ -57,3 +57,8 @@ Reference: `brand/ref1.jpg` (gorizontal, stetoskop qo'lda), `brand/ref2.jpg` (ve
 ## Diktor ovozlari (28.11.2026 dan)
 - Ayol diktor: UZ — Dilzoda `dQR1p9Ft6NUixxE7xn1l`, RU — Elana `Qd4oZ0qGYYI8dkiby8he` (eleven_v4, generations_count=1). Video 30 s dan oshsa — atempo ≤1.2.
 - Har doim «Овоз: AI диктор» belgisi. AI ovoz shifokorning GAPIRAYOTGAN haqiqiy videosiga HECH QACHON qo'yilmaydi (lab sinxroni — aldov bo'ladi). Haqiqiy video faqat o'z ovozi bilan.
+
+## Formatlar (28.11.2026 dan) — KALENDAR.md ga qarang
+- Hafta: Du rasm · Se video · Chor carousel(18:00)+e'lon story(09:00) · Pay video · Ju rasm · Sha carousel(18:00)+e'lon story · Yak savol-javob/interaktiv story.
+- Carousel: 1080×1350, 5–8 slayd: 1 sarlavha+surat · 2 muammo · 3 ilmiy fakt · 4 sabab/xavf · 5 tavsiya · 6 xulosa · 7 CTA+surat · 8 manbalar. Fayllar: kontent/<sana>/carousel/1..N.jpg + caption.txt (UZ+RU bitta izohda). RU slaydlar: kontent/<sana>/ru/carousel/ (Feed'ga faqat UZ carousel chiqadi).
+- Generator: karusel_build.py (namuna), premium.py "size":[1080,1350].

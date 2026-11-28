@@ -1,0 +1,18 @@
+{
+ "label": "МАНБАЛАР",
+ "title": "Илмий манбалар",
+ "small": [
+  "WHO — Hypertension fact sheet, 2025",
+  "2024 ESC Guidelines for the management of elevated blood pressure and hypertension",
+  "ESH position paper on home blood pressure monitoring, 2021",
+  "WHO — Salt reduction fact sheet",
+  "WHO guidelines on physical activity and sedentary behaviour, 2020"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slide": "8 / 8",
+ "ecg": false,
+ "title_size": 68
+}
