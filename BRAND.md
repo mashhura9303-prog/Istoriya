@@ -45,3 +45,9 @@ Reference: `brand/ref1.jpg` (gorizontal, stetoskop qo'lda), `brand/ref2.jpg` (ve
 - Bo'lmagan voqealarni (konferensiya, bemor qabuli va h.k.) AI bilan "suratga olingandek" yaratmaslik — bu obunachilarni chalg'itadi. Bunday sahnalar uchun haqiqiy suratlar so'raladi.
 - AI ovoz shifokorniki deb ko'rsatilmaydi: video manba qatorida «Овоз: AI диктор» yoziladi; diktor — erkak ovozi (Farruh), shifokorning o'z ovozi bilan adashtirilmaydi.
 - Yangi suratlar kelsa `brand/` ga qo'shiladi.
+
+## AI obraz variantlari (vidIQ image_generate, reference: brand/ref1+ref2)
+- Har safar yangi kiyim/poza/muhit — lekin yuz asl suratga mos bo'lishi SHART. Yaratilgan har bir rasm asl surat bilan solishtiriladi; yuz o'xshamasa — ishlatilmaydi (rad etilganlari repo'ga yuklanmaydi).
+- Tasdiqlangan AI rasmlar: `brand/ai/` (egasi tasdiqlagandan keyin). Hozircha: 1_studiya_kostyum, 4_bej_studiya — egasining tasdig'ini kutmoqda.
+- Bo'lmagan voqealar (konferensiyada nutq, mukofot va h.k.) yaratilmaydi. Neytral muhitlar: studiya, kabinet, klinika interyeri.
+- Instagram qoidasi: fotorealistik AI rasm — «AI bilan yaratilgan» deb belgilanadi (story pastida kichik «AI визуал» yozuvi).
