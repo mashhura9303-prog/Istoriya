@@ -23,3 +23,10 @@ Har slaydda: sarlavha · asosiy vizual · 2–4 fakt · xulosa · CTA.
 Gipertoniya · infarkt belgilari · insult · xolesterin/ateroskleroz · taxikardiya · aritmiya ·
 yurak yetishmovchiligi · diabet · semizlik · ovqatlanish · tuz · faollik · uyqu/stress ·
 chekish · tekshiruvlar · EKG/ExoKG/Xolter · afsonalar · yangi tadqiqotlar · bemor xatolari.
+
+## Yangilanish (28.11.2026) — Production System v2
+1. **Web tekshiruv majburiy:** har mavzu WebSearch bilan ESC/AHA/ACC/WHO/NICE/Cochrane/PubMed'da tekshiriladi; havola, yil, eski↔yangi farq `konsepsiya.md` ga yoziladi. Tekshirib bo'lmasa — ochiq aytiladi.
+2. **Ikki til:** UZ (kirill) — `kontent/<sana>/1.jpg|1.mp4`; RU — `kontent/<sana>/ru/`. Tarjima so'zma-so'z emas.
+3. **Ovoz:** ElevenLabs, ovoz Farruh `9TwIsobDB8LwfbmaVTlt`, model eleven_v4, generations_count=1. mp3 → `audio/`. Video: `video.py <spec>.json`. Subtitr SRT ham saqlanadi (CapCut uchun).
+4. **Stiker:** har kun `stiker.md` (опрос/quiz/savol/slider, UZ+RU) — API qo'ya olmaydi, qo'lda qo'shiladi.
+5. **Haftalik tahlil:** har dushanba Windsor orqali story ko'rishlar/javoblar, eng yaxshi mavzular → `tahlil/<sana>.md`.
