@@ -30,3 +30,7 @@ chekish · tekshiruvlar · EKG/ExoKG/Xolter · afsonalar · yangi tadqiqotlar ·
 3. **Ovoz:** ElevenLabs, ovoz Farruh `9TwIsobDB8LwfbmaVTlt`, model eleven_v4, generations_count=1. mp3 → `audio/`. Video: `video.py <spec>.json`. Subtitr SRT ham saqlanadi (CapCut uchun).
 4. **Stiker:** har kun `stiker.md` (опрос/quiz/savol/slider, UZ+RU) — API qo'ya olmaydi, qo'lda qo'shiladi.
 5. **Haftalik tahlil:** har dushanba Windsor orqali story ko'rishlar/javoblar, eng yaxshi mavzular → `tahlil/<sana>.md`.
+
+## Hafta navbati (28.11.2026 dan)
+Dushanba — rasm · Seshanba — video · Chorshanba — rasm · Payshanba — video · Juma — rasm · Shanba — video · Yakshanba — rasm.
+Har kuni UZ, keyin RU joylanadi. Tibbiy fakt web orqali tasdiqlanmasa — o'sha kontent JOYLANMAYDI, egaga sababi yoziladi.
