@@ -24,22 +24,41 @@ def ecg_pts(y,progress,broken):
             if a[0]<xl: f=(xl-a[0])/max(1,b[0]-a[0]); out.append((xl,a[1]+(b[1]-a[1])*f))
             break
     return out
+def photo_band(im,ph,rel):
+    src=P.Image.open(os.path.join(P.ROOT,ph["file"])).convert("RGB") if "_src" not in ph else ph["_src"]
+    ph["_src"]=src
+    PH=ph.get("h",900); sw=int(ph["w"]*(1-0.06*min(1,rel))); sh=int(sw*PH/W)
+    x0=max(0,min(src.width-sw,int(ph["cx"]-sw/2))); y0=max(0,min(src.height-sh,int(ph["cy"]-sh/2)))
+    crop=src.crop((x0,y0,x0+sw,y0+sh)).resize((W,PH),Image.BILINEAR).convert("RGBA")
+    mask=Image.new("L",(W,PH),255); md=ImageDraw.Draw(mask); st=PH-420
+    for y in range(st,PH): md.line([(0,y),(W,y)],fill=int(255*(1-((y-st)/(PH-st))**1.3)))
+    crop.putalpha(mask); im.alpha_composite(crop,(0,0))
+    sh2=Image.new("RGBA",(W,260),(6,18,38,0)); sd=ImageDraw.Draw(sh2)
+    for y in range(260): sd.line([(0,y),(W,y)],fill=(6,18,38,int(170*(1-y/260))))
+    im.alpha_composite(sh2,(0,0)); return PH
 def frame(spec,t,base):
     im=base.copy(); d=ImageDraw.Draw(im); X=80; MW=W-160
     sc=[s for s in spec["scenes"] if s["t0"]<=t<s.get("t1",999)]
     if sc:
-        s=sc[0]; a=appear(t,s["t0"]); fl=P.F("Inter_600SemiBold",32)
-        text_block(d,im,X,170,[s.get("label","")],fl,P.GOLD,a)
-        if a>0: d.line((X,222,X+int(120*a),222),fill=P.GOLD,width=3)
+        s=sc[0]; a=appear(t,s["t0"]); fl=P.F("Inter_600SemiBold",32); TY=300
+        if s.get("photo"):
+            PHh=photo_band(im,s["photo"],(t-s["t0"])/max(1,s.get("t1",t+5)-s["t0"])); d=ImageDraw.Draw(im); TY=PHh-150
+        if s.get("photo") and a>0:
+            tw=d.textlength(s.get("label",""),font=fl); ov=Image.new("RGBA",(W,H),(0,0,0,0)); od=ImageDraw.Draw(ov)
+            od.rounded_rectangle((X-24,150,X+tw+24,212),radius=31,fill=P.NAVY1+(int(215*a),),outline=P.GOLD+(int(255*a),),width=2)
+            im.alpha_composite(ov); text_block(d,im,X,181,[s.get("label","")],fl,P.GOLD_L,a,anchor="lm")
+        else:
+            text_block(d,im,X,170,[s.get("label","")],fl,P.GOLD,a)
+            if a>0: d.line((X,222,X+int(120*a),222),fill=P.GOLD,width=3)
         if s["type"]=="hook":
             ft=P.F("Montserrat_800ExtraBold",92)
-            y=text_block(d,im,X,300,P.wrap(d,s["title"],ft,MW),ft,P.WHITE,a)
+            y=text_block(d,im,X,TY,P.wrap(d,s["title"],ft,MW),ft,P.WHITE,a)
             prog=min(1,max(0,(t-s["t0"])/2.6)); br=t-s["t0"]>2.6
-            pts=ecg_pts(y+220,prog,s.get("broken",True) and br)
+            pts=ecg_pts(y+(90 if s.get("photo") else 220),prog,s.get("broken",True) and br)
             if len(pts)>1: d.line(pts,fill=P.GOLD,width=6,joint="curve")
             if s.get("note") and t>=s["note_t"]:
                 fn=P.F("Inter_600SemiBold",46); b=appear(t,s["note_t"])
-                text_block(d,im,X,y+420,P.wrap(d,s["note"],fn,MW),fn,P.GOLD_L,b,lh=62)
+                text_block(d,im,X,y+(200 if s.get("photo") else 420),P.wrap(d,s["note"],fn,MW),fn,P.GOLD_L,b,lh=62)
         elif s["type"]=="list":
             ft=P.F("Montserrat_800ExtraBold",80)
             y=text_block(d,im,X,300,P.wrap(d,s["title"],ft,MW),ft,P.WHITE,a)
@@ -68,11 +87,12 @@ def frame(spec,t,base):
         elif s["type"]=="cta":
             ft=P.F("Montserrat_800ExtraBold",84)
             lines=P.wrap(d,s["title"],ft,MW)
-            for i,l in enumerate(lines): text_block(d,im,W//2,560+i*100,[l],ft,P.WHITE,a,anchor="ma")
-            b=appear(t,s["t0"]+0.4)
+            ty=TY if s.get("photo") else 560
+            for i,l in enumerate(lines): text_block(d,im,W//2,ty+i*100,[l],ft,P.WHITE,a,anchor="ma")
+            b=appear(t,s["t0"]+0.4); by=ty+len(lines)*100+40 if s.get("photo") else 980
             if b>0:
-                d.rounded_rectangle((X+60,980,W-X-60,1100),radius=60,fill=P.GOLD)
-                d.text((W//2,1040),s.get("button","@mashhurkardiolog"),font=P.F("Montserrat_700Bold",50),fill=P.NAVY1,anchor="mm")
+                d.rounded_rectangle((X+60,by,W-X-60,by+120),radius=60,fill=P.GOLD)
+                d.text((W//2,by+60),s.get("button","@mashhurkardiolog"),font=P.F("Montserrat_700Bold",50),fill=P.NAVY1,anchor="mm")
     # subtitles
     for t0,t1,txt in spec["subs"]:
         if t0<=t<t1:

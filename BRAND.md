@@ -34,3 +34,14 @@ chekish · tekshiruvlar · EKG/ExoKG/Xolter · afsonalar · yangi tadqiqotlar ·
 ## Hafta navbati (28.11.2026 dan)
 Dushanba — rasm · Seshanba — video · Chorshanba — rasm · Payshanba — video · Juma — rasm · Shanba — video · Yakshanba — rasm.
 Har kuni UZ, keyin RU joylanadi. Tibbiy fakt web orqali tasdiqlanmasa — o'sha kontent JOYLANMAYDI, egaga sababi yoziladi.
+
+## Rasmiy brend surati (28.11.2026 dan DOIMIY qoida)
+Reference: `brand/ref1.jpg` (gorizontal, stetoskop qo'lda), `brand/ref2.jpg` (vertikal, qo'llar qovushgan).
+**Vizual identifikatsiya:** yelkagacha to'g'ri qora soch, o'rtadan ajratilgan; to'q jigarrang ko'zlar; oq tibbiy xalat, qizil skrab, ko'k stetoskop; sadaf sirg'a va uzuk; xotirjam, ishonchli nigoh; zamonaviy klinika fonida.
+**Qoidalar:**
+- Har kunlik kontentda shifokor ishtirok etadi: rasm kunlari — 1-slaydda surat (`"photo"` maydoni, premium.py); video kunlari — hook va CTA sahnalarida surat (video.py, Ken Burns).
+- Yuz FAQAT haqiqiy suratdan olinadi: kesish va kattalashtirishdan boshqa o'zgartirish yo'q (retush, AI-yuz, yuz almashtirish — taqiqlangan).
+- Fondagi ko'k ventilyator kadrga tushmasin (crop).
+- Bo'lmagan voqealarni (konferensiya, bemor qabuli va h.k.) AI bilan "suratga olingandek" yaratmaslik — bu obunachilarni chalg'itadi. Bunday sahnalar uchun haqiqiy suratlar so'raladi.
+- AI ovoz shifokorniki deb ko'rsatilmaydi: video manba qatorida «Овоз: AI диктор» yoziladi; diktor — erkak ovozi (Farruh), shifokorning o'z ovozi bilan adashtirilmaydi.
+- Yangi suratlar kelsa `brand/` ga qo'shiladi.

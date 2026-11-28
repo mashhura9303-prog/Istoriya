@@ -2,7 +2,6 @@
  "label": "ESC 2024 · НОВЫЕ РЕКОМЕНДАЦИИ",
  "slide": "1 / 2",
  "title": "В какой зоне ваше давление?",
- "subtitle": "В 2024 году Европейское общество кардиологов обновило категории давления.",
  "zones": [
   [
    "Нормальное",
@@ -19,5 +18,13 @@
  ],
  "conclusion": "«Повышенное» давление — ранний сигнал. Именно на этом этапе изменение образа жизни даёт наибольший эффект.",
  "cta": "Когда вы последний раз измеряли давление?",
- "source": "Источник: 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Значения измерены на приёме у врача."
+ "source": "Источник: 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Значения измерены на приёме у врача.",
+ "photo": {
+  "file": "brand/ref1.jpg",
+  "cx": 1350,
+  "cy": 470,
+  "w": 1200,
+  "h": 760
+ },
+ "title_size": 72
 }

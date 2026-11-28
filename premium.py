@@ -28,6 +28,20 @@ def ecg(d,y,x0=80,x1=1000,color=GOLD,w=4):
     m=(x0+x1)//2
     p=[(x0,y),(m-160,y),(m-130,y-22),(m-100,y),(m-60,y),(m-35,y-110),(m-5,y+70),(m+20,y),(m+90,y),(m+130,y-30),(m+170,y),(x1,y)]
     d.line(p,fill=color,width=w,joint="curve")
+ROOT=os.path.dirname(os.path.abspath(__file__))
+def place_photo(im,ph):
+    """ph: {file, cx, cy, w (manba kengligi px), h (ekrandagi balandlik)} — yuz o'zgartirilmaydi, faqat kesiladi."""
+    src=Image.open(os.path.join(ROOT,ph["file"])).convert("RGB")
+    PH=ph.get("h",1000); sw=ph["w"]; sh=int(sw*PH/W)
+    x0=max(0,min(src.width-sw,int(ph["cx"]-sw/2))); y0=max(0,min(src.height-sh,int(ph["cy"]-sh/2)))
+    crop=src.crop((x0,y0,x0+sw,y0+sh)).resize((W,PH),Image.LANCZOS)
+    mask=Image.new("L",(W,PH),255); md=ImageDraw.Draw(mask); start=PH-460
+    for y in range(start,PH): md.line([(0,y),(W,y)],fill=int(255*(1-((y-start)/(PH-start))**1.3)))
+    im.paste(crop,(0,0),mask)
+    top=Image.new("L",(W,PH),0); td=ImageDraw.Draw(top)
+    for y in range(0,240): td.line([(0,y),(W,y)],fill=int(170*(1-y/240)))
+    im.paste(Image.new("RGB",(W,PH),NAVY1),(0,0),top)
+    return PH
 def render(spec,out):
     im=bg(); d=ImageDraw.Draw(im); X=80; MW=W-2*X
     # top label + slide indicator
@@ -35,6 +49,15 @@ def render(spec,out):
     if spec.get("slide"): d.text((W-X,120),spec["slide"],font=F("Inter_500Medium",30),fill=SOFT,anchor="ra")
     d.line((X,172,X+120,172),fill=GOLD,width=3)
     y=230
+    if spec.get("photo"):
+        PH=place_photo(im,spec["photo"]); d=ImageDraw.Draw(im)
+        fl=F("Inter_600SemiBold",28); tw=d.textlength(spec["label"],font=fl)
+        ov=Image.new("RGBA",(W,H),(0,0,0,0)); od=ImageDraw.Draw(ov)
+        od.rounded_rectangle((X-24,100,X+tw+24,156),radius=28,fill=NAVY1+(215,),outline=GOLD+(255,),width=2)
+        im.paste(Image.alpha_composite(im.convert("RGBA"),ov).convert("RGB")); d=ImageDraw.Draw(im)
+        d.text((X,128),spec["label"],font=fl,fill=GOLD_L,anchor="lm")
+        if spec.get("slide"): d.text((W-X,128),spec["slide"],font=F("Inter_500Medium",30),fill=WHITE,anchor="rm")
+        y=PH-170; spec.setdefault("ecg",False); spec.setdefault("title_size",76)
     ft=F("Montserrat_800ExtraBold",spec.get("title_size",86))
     for l in wrap(d,spec["title"],ft,MW): d.text((X,y),l,font=ft,fill=WHITE); y+=int(ft.size*1.15)
     if spec.get("subtitle"):

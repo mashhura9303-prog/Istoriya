@@ -2,7 +2,6 @@
  "label": "ESC/EAS 2025 · ХОЛЕСТЕРИН",
  "slide": "1 / 2",
  "title": "Lp(a) — скрытый фактор риска",
- "subtitle": "Даже при нормальном холестерине сердечно-сосудистый риск может быть высоким.",
  "bullets": [
   "Уровень Lp(a) в основном определяется генетикой",
   "Выше 50 мг/дл (105 нмоль/л) — фактор, повышающий риск",
@@ -10,5 +9,13 @@
  ],
  "conclusion": "Один анализ — важная информация на всю жизнь.",
  "cta": "Вы сдавали анализ на Lp(a)?",
- "source": "Источник: 2025 Focused Update of the 2019 ESC/EAS Guidelines for the management of dyslipidaemias; ESC/EAS, 2019."
+ "source": "Источник: 2025 Focused Update of the 2019 ESC/EAS Guidelines for the management of dyslipidaemias; ESC/EAS, 2019.",
+ "photo": {
+  "file": "brand/ref2.jpg",
+  "cx": 1130,
+  "cy": 800,
+  "w": 1100,
+  "h": 760
+ },
+ "title_size": 72
 }
