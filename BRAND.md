@@ -52,4 +52,4 @@ Reference: `brand/ref1.jpg` (gorizontal, stetoskop qo'lda), `brand/ref2.jpg` (ve
 - Ruxsat: yengil retush ≤10–15% (teri tonini tekislash, yaltirashni kamaytirish, yorug'lik/rang, tiniqlik). Yuz geometriyasi (shakl, ko'z, burun, lab, qosh, yosh) o'zgarmaydi.
 - Fon almashtirish faqat compositing orqali: odam piksellari asl suratdan, faqat fon yangi.
 - Kiyim/poza/rakurs xilma-xilligi — faqat YANGI HAQIQIY suratlar orqali (egasidan so'raladi).
-- Tayyor rasmlar navbati (har kun boshqasi): brand/retush/ref1_r.jpg, ref2_r.jpg, ref1_navy.jpg, ref2_navy.jpg, ref2_bej.jpg. Yangi haqiqiy suratlar kelsa: `python3 retush.py retush` → `python3 retush.py fon ... navy|bej`.
+- Tayyor rasmlar navbati (har kun boshqasi): brand/retush/ref1_r.jpg, ref2_r.jpg, ref1_navy.jpg, ref2_navy.jpg, ref2_bej.jpg, ref3_exokg_r.jpg (ExoKG xonasi, o'tirgan), ref5_maket_r.jpg (yurak maketi bilan). Yangi haqiqiy suratlar kelsa: `python3 retush.py retush` → `python3 retush.py fon ... navy|bej`.
