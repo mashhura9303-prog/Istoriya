@@ -14,7 +14,7 @@
 | 05.12 | Sha | Carousel 8 slayd + e'lon | Холестерин ҳақида 4 та нотўғри тушунча | ✅ |
 | 06.12 | Yak | Savol-javob Story | Савол йиғиш: «Юрак ҳақида саволингиз борми?» | ✅ (brend/6) |
 | 07.12 | Du | Rasmli Story | Пульс нормаси ва тахикардия | ✅ |
-| 08.12 | Se | Video Story | Инсульт белгилари (BE FAST) | reja |
+| 08.12 | Se | Video Story | Инсульт белгилари (BE FAST) | ✅ |
 | 09.12 | Chor | Carousel + e'lon | Инфарктнинг дастлабки белгилари | reja |
 | 10.12 | Pay | Video Story | Чекиш ва юрак | reja |
 | 11.12 | Ju | Rasmli Story | ЭКГ нимани кўрсатади? | reja |
