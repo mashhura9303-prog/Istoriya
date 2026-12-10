@@ -17,7 +17,7 @@
 | 08.12 | Se | Video Story | Инсульт белгилари (BE FAST) | ✅ |
 | 09.12 | Chor | Carousel + e'lon | Гипертония: билишингиз шарт бўлган фактлар (02.12 dan qayta) | ✅ |
 | 10.12 | Pay | Video Story | Чекиш ва юрак | ✅ |
-| 11.12 | Ju | Rasmli Story | ЭКГ нимани кўрсатади? | reja |
+| 11.12 | Ju | Rasmli Story | ЭКГ нимани кўрсатади? | ✅ |
 | 12.12 | Sha | Carousel + e'lon | Инфарктнинг дастлабки белгилари (09.12 dan surildi) | reja |
 | 13.12 | Yak | Savol-javob Story | 6.12 даги саволларга жавоблар | reja |
 | 14.12 | Du | Rasmli Story | Қандли диабет ва юрак | reja |
