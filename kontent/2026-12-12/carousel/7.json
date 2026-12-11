@@ -1,0 +1,23 @@
+{
+ "photo": {
+  "file": "brand/retush/ref3_exokg_r.jpg",
+  "cx": 1150,
+  "cy": 780,
+  "w": 1200,
+  "h": 820
+ },
+ "label": "@MASHHURKARDIOLOG",
+ "title": "Ҳар бир дақиқа муҳим",
+ "bullets": [
+  "Постни сақлаб қўйинг",
+  "Яқинларингизга юборинг"
+ ],
+ "cta": "Саволлар — Direct",
+ "size": [
+  1080,
+  1350
+ ],
+ "slide": "7 / 8",
+ "ecg": false,
+ "title_size": 68
+}
