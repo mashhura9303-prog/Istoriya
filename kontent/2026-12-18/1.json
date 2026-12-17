@@ -1,0 +1,21 @@
+{
+ "photo": {
+  "file": "brand/retush/ref3_exokg_r.jpg",
+  "cx": 1150,
+  "cy": 720,
+  "w": 1150,
+  "h": 760
+ },
+ "label": "ЭХОКГ · ЮРАК УЗИ",
+ "slide": "1 / 2",
+ "title": "ЭхоКГ нима ва қачон керак?",
+ "title_size": 68,
+ "subtitle": "Товуш тўлқинлари ёрдамида юрак тасвири — оғриқсиз, нурланишсиз.",
+ "bullets": [
+  "Юрак ўлчами ва девор қалинлиги",
+  "Юракнинг қисқариш кучи",
+  "Клапанлар қандай ишлаши"
+ ],
+ "cta": "ЭКГ ва ЭхоКГ фарқини биласизми?",
+ "source": "Манба: AHA — What Is Echocardiography?; Mayo Clinic — Echocardiogram; Harvard Health."
+}

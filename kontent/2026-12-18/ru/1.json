@@ -1,0 +1,21 @@
+{
+ "photo": {
+  "file": "brand/retush/ref3_exokg_r.jpg",
+  "cx": 1150,
+  "cy": 720,
+  "w": 1150,
+  "h": 760
+ },
+ "label": "ЭХОКГ · УЗИ СЕРДЦА",
+ "slide": "1 / 2",
+ "title": "ЭхоКГ: что это и когда нужно?",
+ "title_size": 68,
+ "subtitle": "Изображение сердца с помощью ультразвука — безболезненно и без облучения.",
+ "bullets": [
+  "Размеры сердца и толщина стенок",
+  "Сила сокращения сердца",
+  "Работа клапанов"
+ ],
+ "cta": "ЭКГ и ЭхоКГ — в чём разница?",
+ "source": "Источник: AHA — What Is Echocardiography?; Mayo Clinic — Echocardiogram; Harvard Health."
+}

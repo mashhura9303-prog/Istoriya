@@ -24,7 +24,7 @@
 | 15.12 | Se | Video Story | Стресс ва юрак | ✅ |
 | 16.12 | Chor | Carousel + e'lon | Беморлар кўп берадиган саволлар | ✅ |
 | 17.12 | Pay | Video Story | Бўлмачалар фибрилляцияси — аритмия | ✅ |
-| 18.12 | Ju | Rasmli Story | ЭхоКГ нима ва қачон керак? | reja |
+| 18.12 | Ju | Rasmli Story | ЭхоКГ нима ва қачон керак? | tayyor |
 | 19.12 | Sha | Carousel + e'lon | Замонавий кардиологиянинг янги тавсиялари (2024–2025) | reja |
 | 20.12 | Yak | Interaktiv Story | Юрак бўйича викторина | reja |
 | 21.12 | Du | Rasmli Story | Холтер мониторинг | reja |
