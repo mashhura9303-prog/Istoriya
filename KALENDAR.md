@@ -26,7 +26,7 @@
 | 17.12 | Pay | Video Story | Бўлмачалар фибрилляцияси — аритмия | ✅ |
 | 18.12 | Ju | Rasmli Story | ЭхоКГ нима ва қачон керак? | ✅ |
 | 19.12 | Sha | Carousel + e'lon | Замонавий кардиологиянинг янги тавсиялари (2024–2025) | tayyor |
-| 20.12 | Yak | Interaktiv Story | Юрак бўйича викторина | reja |
+| 20.12 | Yak | Interaktiv Story | Юрак бўйича викторина | tayyor |
 | 21.12 | Du | Rasmli Story | Холтер мониторинг | reja |
 | 22.12 | Se | Video Story | Семизлик ва юрак | reja |
 | 23.12 | Chor | Carousel + e'lon | Юрак саломатлиги учун 7 маслаҳат | reja |
