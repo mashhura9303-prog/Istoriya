@@ -28,7 +28,7 @@
 | 19.12 | Sha | Carousel + e'lon | Замонавий кардиологиянинг янги тавсиялари (2024–2025) | ✅ |
 | 20.12 | Yak | Interaktiv Story | Юрак бўйича викторина | ✅ |
 | 21.12 | Du | Rasmli Story | Холтер мониторинг | ✅ |
-| 22.12 | Se | Video Story | Семизлик ва юрак | reja |
+| 22.12 | Se | Video Story | Семизлик ва юрак | tayyor |
 | 23.12 | Chor | Carousel + e'lon | Юрак саломатлиги учун 7 маслаҳат | reja |
 | 24.12 | Pay | Video Story | Совуқ ҳаво ва юрак | reja |
 | 25.12 | Ju | Rasmli Story | Юрак етишмовчилиги белгилари | reja |
