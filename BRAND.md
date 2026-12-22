@@ -27,9 +27,9 @@ chekish · tekshiruvlar · EKG/ExoKG/Xolter · afsonalar · yangi tadqiqotlar ·
 ## Yangilanish (28.11.2026) — Production System v2
 1. **Web tekshiruv majburiy:** har mavzu WebSearch bilan ESC/AHA/ACC/WHO/NICE/Cochrane/PubMed'da tekshiriladi; havola, yil, eski↔yangi farq `konsepsiya.md` ga yoziladi. Tekshirib bo'lmasa — ochiq aytiladi.
 2. **Ikki til:** UZ (kirill) — `kontent/<sana>/1.jpg|1.mp4`; RU — `kontent/<sana>/ru/`. Tarjima so'zma-so'z emas.
-3. **Ovoz:** ElevenLabs, ovoz Farruh `9TwIsobDB8LwfbmaVTlt`, model eleven_v4, generations_count=1. mp3 → `audio/`. Video: `video.py <spec>.json`. Subtitr SRT ham saqlanadi (CapCut uchun).
+3. **Ovoz:** ElevenLabs, ayol diktor (UZ Dilzoda `dQR1p9Ft6NUixxE7xn1l`, RU Elana `Qd4oZ0qGYYI8dkiby8he`), model eleven_v4, generations_count=1. mp3 → `audio/`. Video: `video.py <spec>.json`. Subtitr SRT ham saqlanadi (CapCut uchun).
 4. **Stiker:** har kun `stiker.md` (опрос/quiz/savol/slider, UZ+RU) — API qo'ya olmaydi, qo'lda qo'shiladi.
-5. **Haftalik tahlil:** har dushanba Windsor orqali story ko'rishlar/javoblar, eng yaxshi mavzular → `tahlil/<sana>.md`.
+5. **Haftalik tahlil:** har yakshanba Windsor orqali story ko'rishlar/javoblar, eng yaxshi mavzular → `tahlil/<sana>.md`.
 
 ## Hafta navbati (28.11.2026 dan)
 Dushanba — rasm · Seshanba — video · Chorshanba — rasm · Payshanba — video · Juma — rasm · Shanba — video · Yakshanba — rasm.
@@ -43,7 +43,7 @@ Reference: `brand/ref1.jpg` (gorizontal, stetoskop qo'lda), `brand/ref2.jpg` (ve
 - Yuz FAQAT haqiqiy suratdan olinadi: kesish va kattalashtirishdan boshqa o'zgartirish yo'q (retush, AI-yuz, yuz almashtirish — taqiqlangan).
 - Fondagi ko'k ventilyator kadrga tushmasin (crop).
 - Bo'lmagan voqealarni (konferensiya, bemor qabuli va h.k.) AI bilan "suratga olingandek" yaratmaslik — bu obunachilarni chalg'itadi. Bunday sahnalar uchun haqiqiy suratlar so'raladi.
-- AI ovoz shifokorniki deb ko'rsatilmaydi: video manba qatorida «Овоз: AI диктор» yoziladi; diktor — erkak ovozi (Farruh), shifokorning o'z ovozi bilan adashtirilmaydi.
+- AI ovoz shifokorniki deb ko'rsatilmaydi: video manba qatorida «Овоз: AI диктор» yoziladi; diktor — ayol AI ovozi (Dilzoda/Elana), shifokorning o'z ovozi bilan adashtirilmaydi.
 - Yangi suratlar kelsa `brand/` ga qo'shiladi.
 
 ## YUZ QOIDASI (28.11.2026, egasining qat'iy talabi — avvalgi AI qoidalarini BEKOR QILADI)
