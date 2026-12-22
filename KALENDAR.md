@@ -1,6 +1,6 @@
 # 30 kunlik kontent kalendari — @mashhurkardiolog (29.11 – 28.12.2026)
-**Vaqt:** Story — har kuni 09:00 · Carousel — Chorshanba va Shanba 18:00 (Asia/Tashkent)
-**Hafta formati:** Du — rasmli Story · Se — video Story · Chor — Carousel 18:00 + 09:00 da Story e'lon · Pay — video Story · Ju — rasmli Story · Sha — Carousel 18:00 + 09:00 da Story e'lon · Yak — savol-javob / interaktiv Story
+**Vaqt:** Story — har kuni 09:00 (Asia/Tashkent). **22.12 dan: FAQAT Story** — carousel, post, Reels va «Янги пост» e'lonlari yo'q.
+**Hafta formati:** Du — rasmli Story · Se — video Story · Chor — rasmli Story · Pay — video Story · Ju — rasmli Story · Sha — video Story · Yak — savol-javob / interaktiv Story
 **Har bir kontent:** UZ (kirill) + RU · haqiqiy suratlar (brand/retush/) · faktlar chiqishdan oldin web orqali tekshiriladi · ✅ = fayllar tayyor
 
 | Sana | Kun | Format | Mavzu | Holat |
@@ -29,13 +29,13 @@
 | 20.12 | Yak | Interaktiv Story | Юрак бўйича викторина | ✅ |
 | 21.12 | Du | Rasmli Story | Холтер мониторинг | ✅ |
 | 22.12 | Se | Video Story | Семизлик ва юрак | ✅ |
-| 23.12 | Chor | Carousel + e'lon | Юрак саломатлиги учун 7 маслаҳат | tayyor |
+| 23.12 | Chor | Rasmli Story (2 slayd) | Юрак саломатлиги учун 7 маслаҳат | tayyor |
 | 24.12 | Pay | Video Story | Совуқ ҳаво ва юрак | reja |
 | 25.12 | Ju | Rasmli Story | Юрак етишмовчилиги белгилари | reja |
-| 26.12 | Sha | Carousel + e'lon | Байрам дастурхони ва юрак (туз, алкоголь) | reja |
+| 26.12 | Sha | Video Story | Байрам дастурхони ва юрак (туз, алкоголь) | reja |
 | 27.12 | Yak | Savol-javob Story | Ҳафта саволларига жавоблар | reja |
 | 28.12 | Du | Rasmli Story | Йиллик текширув режаси | reja |
 
-**Instagram API cheklovlari (Windsor orqali):** Story — rasm (JPEG ≤8 MB) yoki video (MP4/MOV, 3–60 s, ≤100 MB); stikerlar (so'rovnoma, quiz) API orqali qo'yilmaydi — `stiker.md` bo'yicha qo'lda. Carousel — 2–10 ta rasm/video, JPEG ≤8 MB, nisbat 4:5 dan 1.91:1 gacha, izoh ≤2200 belgi. Carousel Feed'ga chiqadi va doimiy qoladi.
+**Instagram API cheklovlari (Windsor orqali):** Story — rasm (JPEG ≤8 MB) yoki video (MP4/MOV, 3–60 s, ≤100 MB); stikerlar (so'rovnoma, quiz) API orqali qo'yilmaydi — `stiker.md` bo'yicha qo'lda.
 
-*«Юрак учун зарарли 7 одат» karuseli 12.12 dan keyingi bo'sh carousel kuniga suriladi.*
+*«Юрак учун зарарли 7 одат» — keyingi bo'sh Story kuniga (faqat Story formatida).*

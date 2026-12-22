@@ -59,6 +59,11 @@ Reference: `brand/ref1.jpg` (gorizontal, stetoskop qo'lda), `brand/ref2.jpg` (ve
 - Har doim «Овоз: AI диктор» belgisi. AI ovoz shifokorning GAPIRAYOTGAN haqiqiy videosiga HECH QACHON qo'yilmaydi (lab sinxroni — aldov bo'ladi). Haqiqiy video faqat o'z ovozi bilan.
 
 ## Formatlar (28.11.2026 dan) — KALENDAR.md ga qarang
-- Hafta: Du rasm · Se video · Chor carousel(18:00)+e'lon story(09:00) · Pay video · Ju rasm · Sha carousel(18:00)+e'lon story · Yak savol-javob/interaktiv story.
-- Carousel: 1080×1350, 5–8 slayd: 1 sarlavha+surat · 2 muammo · 3 ilmiy fakt · 4 sabab/xavf · 5 tavsiya · 6 xulosa · 7 CTA+surat · 8 manbalar. Fayllar: kontent/<sana>/carousel/1..N.jpg + caption.txt (UZ+RU bitta izohda). RU slaydlar: kontent/<sana>/ru/carousel/ (Feed'ga faqat UZ carousel chiqadi).
-- Generator: karusel_build.py (namuna), premium.py "size":[1080,1350].
+- Hafta: Du rasmli Story · Se video Story · Chor rasmli Story · Pay video Story · Ju rasmli Story · Sha video Story · Yak savol-javob/interaktiv Story. Hammasi 09:00.
+- Rasmli Story: premium.py, 2 slayd, 1080×1920, 1-slaydda brand/retush/ surati. Video Story: video.py, ≤30 s.
+
+## FAQAT STORY (22.12.2026, egasining qat'iy talabi — avvalgi carousel qoidalarini BEKOR QILADI)
+- @mashhurkardiolog ga FAQAT Story joylanadi (create_story).
+- Carousel, rasmli post, video post, Reels — HECH QACHON tayyorlanmaydi va joylanmaydi (create_carousel_post, create_image_post, create_video_post ishlatilmaydi).
+- «Янги пост · бугун 18:00» kabi e'lon Story'lari qilinmaydi — har kuni oddiy mazmunli Story.
+- karusel_build.py va eski carousel papkalari faqat arxiv uchun.
