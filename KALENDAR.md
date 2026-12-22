@@ -29,7 +29,7 @@
 | 20.12 | Yak | Interaktiv Story | Юрак бўйича викторина | ✅ |
 | 21.12 | Du | Rasmli Story | Холтер мониторинг | ✅ |
 | 22.12 | Se | Video Story | Семизлик ва юрак | ✅ |
-| 23.12 | Chor | Carousel + e'lon | Юрак саломатлиги учун 7 маслаҳат | reja |
+| 23.12 | Chor | Carousel + e'lon | Юрак саломатлиги учун 7 маслаҳат | tayyor |
 | 24.12 | Pay | Video Story | Совуқ ҳаво ва юрак | reja |
 | 25.12 | Ju | Rasmli Story | Юрак етишмовчилиги белгилари | reja |
 | 26.12 | Sha | Carousel + e'lon | Байрам дастурхони ва юрак (туз, алкоголь) | reja |
