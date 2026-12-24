@@ -1,0 +1,22 @@
+{
+ "photo": {
+  "file": "brand/retush/ref5_maket_r.jpg",
+  "cx": 880,
+  "cy": 1250,
+  "w": 1500,
+  "h": 1000
+ },
+ "label": "ЮРАК ЕТИШМОВЧИЛИГИ",
+ "title": "Юрак етишмовчилиги: 5 белги",
+ "bullets": [
+  "Ҳансираш — ҳаракатда ёки ётганда",
+  "Оёқ, тўпиқ шиши",
+  "Тез чарчаш, ҳолсизлик",
+  "Тунда йўтал",
+  "Қисқа вақтда вазн ортиши"
+ ],
+ "cta": "Бу белгилар сизда борми?",
+ "source": "Манба: AHA — Heart Failure Signs and Symptoms; ESC HFA — Heart Failure Matters.",
+ "slide": "1 / 2",
+ "title_size": 68
+}

@@ -31,7 +31,7 @@
 | 22.12 | Se | Video Story | Семизлик ва юрак | ✅ |
 | 23.12 | Chor | Rasmli Story (2 slayd) | Юрак саломатлиги учун 7 маслаҳат | ✅ |
 | 24.12 | Pay | Video Story | Совуқ ҳаво ва юрак | ✅ |
-| 25.12 | Ju | Rasmli Story | Юрак етишмовчилиги белгилари | reja |
+| 25.12 | Ju | Rasmli Story | Юрак етишмовчилиги белгилари | tayyor |
 | 26.12 | Sha | Video Story | Байрам дастурхони ва юрак (туз, алкоголь) | reja |
 | 27.12 | Yak | Savol-javob Story | Ҳафта саволларига жавоблар | reja |
 | 28.12 | Du | Rasmli Story | Йиллик текширув режаси | reja |
