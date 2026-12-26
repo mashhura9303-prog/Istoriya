@@ -33,7 +33,7 @@
 | 24.12 | Pay | Video Story | Совуқ ҳаво ва юрак | ✅ |
 | 25.12 | Ju | Rasmli Story | Юрак етишмовчилиги белгилари | ✅ |
 | 26.12 | Sha | Video Story | Байрам дастурхони ва юрак (туз, алкоголь) | ✅ |
-| 27.12 | Yak | Savol-javob Story | Ҳафта саволларига жавоблар | reja |
+| 27.12 | Yak | Savol-javob Story | Ҳафта саволларига жавоблар | tayyor |
 | 28.12 | Du | Rasmli Story | Йиллик текширув режаси | reja |
 
 **Instagram API cheklovlari (Windsor orqali):** Story — rasm (JPEG ≤8 MB) yoki video (MP4/MOV, 3–60 s, ≤100 MB); stikerlar (so'rovnoma, quiz) API orqali qo'yilmaydi — `stiker.md` bo'yicha qo'lda.
