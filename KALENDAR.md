@@ -1,4 +1,4 @@
-# 30 kunlik kontent kalendari — @mashhurkardiolog (29.11 – 28.12.2026)
+# 30 kunlik kontent kalendari — @mashhurkardiolog (29.11.2026 – 04.01.2027)
 **Vaqt:** Story — har kuni 09:00 (Asia/Tashkent). **22.12 dan: FAQAT Story** — carousel, post, Reels va «Янги пост» e'lonlari yo'q.
 **Hafta formati:** Du — rasmli Story · Se — video Story · Chor — rasmli Story · Pay — video Story · Ju — rasmli Story · Sha — video Story · Yak — savol-javob / interaktiv Story
 **Har bir kontent:** UZ (kirill) + RU · haqiqiy suratlar (brand/retush/) · faktlar chiqishdan oldin web orqali tekshiriladi · ✅ = fayllar tayyor
@@ -34,7 +34,14 @@
 | 25.12 | Ju | Rasmli Story | Юрак етишмовчилиги белгилари | ✅ |
 | 26.12 | Sha | Video Story | Байрам дастурхони ва юрак (туз, алкоголь) | ✅ |
 | 27.12 | Yak | Savol-javob Story | Ҳафта саволларига жавоблар | ✅ |
-| 28.12 | Du | Rasmli Story | Йиллик текширув режаси | reja |
+| 28.12 | Du | Rasmli Story | Йиллик текширув режаси | tayyor |
+| 29.12 | Se | Video Story | Юрак учун зарарли 7 одат | reja |
+| 30.12 | Chor | Rasmli Story | Пульсни ўзингиз қандай ўлчайсиз | reja |
+| 31.12 | Pay | Video Story | Янги йилда юрак учун 3 мақсад | reja |
+| 01.01 | Ju | Rasmli Story | Стресс ва юрак | reja |
+| 02.01 | Sha | Video Story | Тамаки, нос, электрон сигарет ва юрак | reja |
+| 03.01 | Yak | Savol-javob Story | Ҳафта саволларига жавоблар | reja |
+| 04.01 | Du | Rasmli Story | Қандли диабет ва юрак | reja |
 
 **Instagram API cheklovlari (Windsor orqali):** Story — rasm (JPEG ≤8 MB) yoki video (MP4/MOV, 3–60 s, ≤100 MB); stikerlar (so'rovnoma, quiz) API orqali qo'yilmaydi — `stiker.md` bo'yicha qo'lda.
 
