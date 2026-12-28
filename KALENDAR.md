@@ -35,7 +35,7 @@
 | 26.12 | Sha | Video Story | Байрам дастурхони ва юрак (туз, алкоголь) | ✅ |
 | 27.12 | Yak | Savol-javob Story | Ҳафта саволларига жавоблар | ✅ |
 | 28.12 | Du | Rasmli Story | Йиллик текширув режаси | ✅ |
-| 29.12 | Se | Video Story | Юрак учун зарарли 7 одат | reja |
+| 29.12 | Se | Video Story | Юрак учун зарарли 7 одат | tayyor |
 | 30.12 | Chor | Rasmli Story | Пульсни ўзингиз қандай ўлчайсиз | reja |
 | 31.12 | Pay | Video Story | Янги йилда юрак учун 3 мақсад | reja |
 | 01.01 | Ju | Rasmli Story | Стресс ва юрак | reja |
